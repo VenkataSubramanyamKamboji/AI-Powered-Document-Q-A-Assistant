@@ -1,0 +1,127 @@
+For **this C-DAC TRUST JD**, the project that gives you the **best alignment-to-effort ratio** is:
+
+## AI-Powered Document Q&A Assistant (RAG-based)
+
+### Why this one?
+
+It aligns with:
+
+* ✅ Artificial Intelligence
+* ✅ Machine Learning
+* ✅ Applied Research
+* ✅ Full Stack Development
+* ✅ Technical Documentation
+* ✅ Python
+* ✅ REST APIs
+* ✅ Data Processing
+
+And you already have experience with:
+
+* NLP
+* OCR
+* LLMs
+* FastAPI
+
+So you're not starting from scratch.
+
+---
+
+## Simple Version You Can Build in a Few Days
+
+### Features
+
+1. Upload PDF
+2. Extract text
+3. Store chunks
+4. Ask questions about the document
+5. Get AI-generated answers
+
+### Tech Stack
+
+**Backend**
+
+* Python
+* FastAPI
+
+**AI**
+
+* Gemini API or OpenAI API
+* LangChain (optional)
+
+**Frontend**
+
+* React (optional)
+* Even simple HTML is enough
+
+**Storage**
+
+* ChromaDB or FAISS
+
+---
+
+## Resume Project Entry
+
+### AI-Powered Document Q&A Assistant
+
+*Python, FastAPI, LLMs, RAG, ChromaDB*
+
+* Developed an AI-powered document question-answering system using Retrieval-Augmented Generation (RAG).
+* Implemented PDF text extraction, document chunking, semantic search, and context-aware answer generation.
+* Built REST APIs for document upload, indexing, and intelligent retrieval using Python and FastAPI.
+* Improved information access by enabling natural-language querying over technical documents.
+
+---
+
+## Why Recruiters Like It
+
+Compared to ChurnXpert:
+
+### ChurnXpert
+
+Recruiter reaction:
+
+> Another customer churn project.
+
+Very common.
+
+---
+
+### Document Q&A Assistant
+
+Recruiter reaction:
+
+> AI
+> LLMs
+> RAG
+> APIs
+> FastAPI
+> Research-oriented
+
+Much more relevant to current C-DAC work.
+
+---
+
+## If You Want the Fastest Possible Project
+
+Build:
+
+### PDF Chatbot
+
+Upload PDF → Ask Questions → Get Answers
+
+You can finish a working version quickly using:
+
+* FastAPI
+* Gemini API
+* ChromaDB
+* PyPDF
+
+and it aligns very well with:
+
+* AI
+* ML
+* Applied Research
+* Full Stack
+* Software Engineering
+
+For your profile, this would be the most practical project to replace **ChurnXpert** if you're looking to strengthen alignment with the TRUST/AI-ML tracks.
